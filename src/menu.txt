@@ -1,0 +1,4 @@
+Pizza,150,Extra Cheese:50,Extra Toppings:70
+Burger,100,Cheese Slice:20,Double Patty:50
+Coffee,80,Extra Shot:30,Cold Cream:40
+Pasta,120,Garlic Bread:40,Cheese Dip:30
